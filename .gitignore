@@ -1,0 +1,19 @@
+# Secrets and local credentials (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+secrets/
+credentials/
+*.secret
+
+# Local tool caches and OS noise
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
